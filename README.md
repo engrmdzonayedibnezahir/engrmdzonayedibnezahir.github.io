@@ -19,3 +19,8 @@ A responsive static portfolio website designed for free hosting with GitHub Page
 - Replace the generic LinkedIn destination in `index.html` with the owner's profile URL.
 - Add other verified projects, dates, qualifications and approved photographs when available.
 - The site intentionally does not invent education, certifications, employment dates or a personal email address.
+
+
+## Project photo gallery update
+This package includes the portfolio website and seven original project/site photographs in `assets/projects/`.
+To publish the update, upload and replace the contents of this package in the root of the GitHub Pages repository (`engrmdzonayedibnezahir/engrmdzonayedibnezahir.github.io`). Keep the existing `profile-zonayed.webp` file.

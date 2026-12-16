@@ -17,3 +17,49 @@
 .gallery-caption h3{font:700 17px var(--display);margin:0 0 7px}
 .gallery-caption p{font-size:12px;color:var(--muted);margin:0;line-height:1.75}
 @media(max-width:650px){.project-gallery{grid-template-columns:1fr;gap:15px}.gallery-featured{grid-column:auto}.gallery-image img,.gallery-featured .gallery-image img{height:235px}.gallery-caption{padding:16px}}
+
+/* Portfolio refinement — accessibility, clarity and responsive polish */
+:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+.skip-link{position:fixed;top:12px;left:12px;z-index:1000;padding:10px 14px;background:var(--cyan);color:#07131f;border-radius:5px;font-weight:700;transform:translateY(-160%)}
+.skip-link:focus{transform:translateY(0)}
+.reading-progress{position:fixed;z-index:100;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--cyan),var(--blue));box-shadow:0 0 12px #63d7e755}
+.site-header{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{white-space:nowrap}
+.nav a{transition:color .2s ease}
+.hero{isolation:isolate}
+.hero-copy{position:relative;z-index:2}
+.hero h1{max-width:720px}
+.hero-text{max-width:560px}
+.hero-meta{flex-wrap:wrap}
+.section-heading{align-items:flex-end}
+.expertise-card,.gallery-card,.about-note,.contact-panel{box-shadow:0 18px 45px #02081220}
+.gallery-image img{object-position:center}
+.gallery-caption{min-height:128px}
+.gallery-card:focus-within{border-color:var(--cyan)}
+.contact-actions .button{min-width:145px;justify-content:center}
+.contact-hint{line-height:1.8}
+footer .brand{color:var(--text)}
+@media(max-width:850px){
+ .site-header{padding-inline:22px}
+ .nav{gap:14px}
+ .hero{gap:18px}
+ .hero h1{letter-spacing:-3px}
+ .about-grid{grid-template-columns:.8fr 1fr}
+ .about-details{grid-column:1/-1}
+}
+@media(max-width:650px){
+ .site-header{position:sticky;top:0;background:#0c1422ed;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+ .nav{box-shadow:0 18px 35px #0005}
+ .hero{padding-top:58px}
+ .hero h1{font-size:clamp(43px,12vw,58px)}
+ .hero-meta{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ .about-grid{grid-template-columns:1fr}
+ .about-details{grid-column:auto}
+ .profile-photo-card{max-width:100%;width:min(100%,380px)}
+ .gallery-caption{min-height:0}
+ .section-heading h2{letter-spacing:-1.4px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

@@ -63,3 +63,20 @@ footer .brand{color:var(--text)}
  html{scroll-behavior:auto}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Technical skills and project spotlight */
+.skills-section{border-top:1px solid var(--line)}
+.skills-layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.skills-group{padding:25px;background:linear-gradient(145deg,#17283c,#101c2b);border:1px solid var(--line);border-radius:9px}
+.skills-group h3{font:700 17px var(--display);margin:0 0 18px}
+.skill-chips{display:flex;flex-wrap:wrap;gap:9px}
+.skill-chips span{padding:9px 12px;border:1px solid #7fd8e433;border-radius:5px;color:#d6e5f0;font-size:11px;background:#0c1a29}
+.case-study-section{border-top:1px solid var(--line)}
+.case-study-card{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;padding:34px;background:linear-gradient(125deg,#172b40,#111d2d);border:1px solid #63d7e744;border-radius:10px}
+.case-study-copy h2{font:800 clamp(27px,3vw,38px)/1.2 var(--display);margin:12px 0}
+.case-study-copy p{max-width:650px;color:var(--muted);font-size:13px;line-height:1.9}
+.case-study-status{display:inline-flex;align-items:center;gap:9px;margin-top:12px;padding:10px 13px;border:1px solid #6ee7a444;border-radius:5px;color:#b9f5d0;font-size:11px;font-weight:700}
+.case-study-side{padding:22px;border-left:1px solid var(--line)}
+.case-label{font-size:9px;letter-spacing:1.5px;color:var(--cyan);font-weight:700}
+.case-study-side ul{padding-left:17px;margin:15px 0 0;color:#c4d1df;font-size:12px;line-height:2.2}
+@media(max-width:650px){.skills-layout,.case-study-card{grid-template-columns:1fr}.case-study-card{padding:23px}.case-study-side{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}}

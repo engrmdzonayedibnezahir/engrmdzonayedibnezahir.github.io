@@ -96,3 +96,10 @@ footer .brand{color:var(--text)}
 .case-study-gallery figcaption span,.case-study-note{font-size:10px;color:var(--muted)}
 .case-study-note{line-height:1.7;margin-top:12px}
 @media(max-width:650px){.case-study-intro{grid-template-columns:1fr;gap:12px}.case-study-gallery{grid-template-columns:1fr}.case-study-gallery img{height:230px}.case-study-card{grid-template-columns:1fr}}
+
+.contact-details{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.contact-details>div{display:flex;flex-direction:column;gap:5px;min-width:170px;padding:13px 15px;border:1px solid var(--line);border-radius:6px;background:#0c1928a8}
+.contact-label{font-size:8px;letter-spacing:1.4px;color:var(--cyan);font-weight:700}
+.contact-details a,.contact-details strong{font-size:11px;color:#e2edf7;font-weight:600}
+.contact-details a:hover{color:var(--cyan)}
+@media(max-width:650px){.contact-details{display:grid;grid-template-columns:1fr}.contact-details>div{min-width:0}}

@@ -103,3 +103,63 @@ footer .brand{color:var(--text)}
 .contact-details a,.contact-details strong{font-size:11px;color:#e2edf7;font-weight:600}
 .contact-details a:hover{color:var(--cyan)}
 @media(max-width:650px){.contact-details{display:grid;grid-template-columns:1fr}.contact-details>div{min-width:0}}
+
+/* Premium corporate finish */
+:root{--bg:#081321;--panel:#101f31;--panel2:#15283d;--text:#f5f8fc;--muted:#aab8c8;--cyan:#70deed;--blue:#8aa6ff;--line:rgba(193,216,239,.16)}
+body{font-size:16px;line-height:1.7;background:radial-gradient(ellipse at 78% 8%,#14314a55 0,transparent 34%),var(--bg)}
+.site-header{height:76px;max-width:1240px;padding-inline:30px;position:sticky;top:0;background:rgba(8,19,33,.88);border-bottom-color:rgba(193,216,239,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.nav{gap:clamp(12px,1.65vw,23px);font-size:11px;white-space:nowrap}
+.nav a{padding-block:9px}
+.nav-cta{padding:9px 13px;border-radius:999px;background:#70deed12}
+.section{max-width:1240px;padding:104px 30px}
+.hero{min-height:660px;padding-top:75px}
+.hero h1{font-size:clamp(52px,6.2vw,82px);letter-spacing:-4.5px}
+.hero h2{font-size:15px;line-height:1.7}
+.hero-text{font-size:16px;line-height:1.8;color:#b5c2d0}
+.button{min-height:46px;padding:13px 20px;border-radius:7px;font-size:12px}
+.button-primary{box-shadow:0 8px 24px #70deed22}
+.button-primary:hover{background:#91eaf4;box-shadow:0 12px 28px #70deed30}
+.button-ghost{background:#ffffff06}
+.hero-meta{gap:34px}
+.hero-meta strong{font-size:13px}
+.hero-meta span{font-size:12px;color:#aab8c8}
+.section-heading{margin-bottom:42px}
+.section-heading h2,.contact-panel h2{font-size:clamp(36px,4.2vw,54px);letter-spacing:-2.2px}
+.section-lead{font-size:14px;line-height:1.8;color:#aab8c8}
+.section-kicker{font-size:10px;letter-spacing:2px}
+.profile-photo-card,.about-note,.expertise-card,.skills-group,.gallery-card,.case-study-card,.contact-panel{border-radius:12px}
+.profile-photo-card{box-shadow:0 24px 65px #0005}
+.profile-photo-card img{aspect-ratio:4/5;object-position:center 28%}
+.profile-photo-card figcaption{padding:17px 18px}
+.profile-photo-card figcaption strong{font-size:14px}
+.profile-photo-card figcaption span{font-size:11px}
+.expertise-grid{gap:17px}
+.expertise-card{padding:28px 23px;min-height:270px;background:linear-gradient(150deg,#172b40,#0f1d2e)}
+.expertise-card h3{font-size:18px}
+.expertise-card p,.project-info p,.timeline-entry p{font-size:13px;line-height:1.85}
+.skills-layout{gap:18px}
+.skills-group{padding:27px}
+.skill-chips span{font-size:12px;padding:9px 13px}
+.project-gallery{gap:22px}
+.gallery-card{background:linear-gradient(145deg,#172b40,#0d1a2a)}
+.gallery-caption{padding:21px 22px;min-height:145px}
+.gallery-caption h3{font-size:19px}
+.gallery-caption p{font-size:13px;line-height:1.8}
+.case-study-card{padding:38px}
+.case-study-copy p,.case-study-intro>p{font-size:14px;line-height:1.85}
+.case-study-side ul{font-size:13px;line-height:2}
+.timeline{max-width:900px}
+.timeline-entry{padding-bottom:40px}
+.timeline-entry h3{font-size:19px}
+.timeline-entry h4{font-size:12px}
+.contact-panel{padding:70px;background:radial-gradient(circle at 90% 10%,#28648766,transparent 38%),linear-gradient(125deg,#172d43,#0e1b2b);box-shadow:0 24px 70px #0004}
+.contact-panel>p{font-size:15px;line-height:1.85}
+.contact-details>div{padding:15px 17px;border-radius:8px}
+.contact-details a,.contact-details strong{font-size:12px}
+footer{max-width:1240px;padding:28px 30px 38px;font-size:11px}
+a,button{ -webkit-tap-highlight-color:transparent }
+:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+@media(max-width:1100px){.nav{gap:10px;font-size:10px}.site-header{padding-inline:22px}.section{padding-inline:24px}}
+@media(max-width:850px){.site-header{height:72px}.nav{gap:12px}.hero{min-height:610px}.hero h1{letter-spacing:-3px}.section{padding-block:88px}}
+@media(max-width:650px){.site-header{height:68px;padding-inline:20px}.nav{top:67px;padding:18px 20px 22px;gap:4px}.nav a{padding:10px 8px;font-size:13px}.nav-cta{border-radius:7px;margin-top:6px}.section{padding:74px 20px}.hero{padding-top:55px;gap:8px}.hero h1{font-size:clamp(44px,12vw,58px);letter-spacing:-2.8px}.hero-text{font-size:15px;line-height:1.8}.hero-actions{gap:9px}.button{min-height:44px;padding:12px 15px}.hero-meta{margin-top:30px}.section-heading h2{font-size:36px}.about-note{padding:25px}.about-note p{font-size:17px}.expertise-grid{gap:12px}.expertise-card{min-height:245px;padding:21px 16px}.skills-group{padding:22px}.case-study-card{padding:24px}.contact-panel{padding:32px 23px}.contact-panel h2{font-size:34px}footer{padding:22px 20px 30px}}
+@media(max-width:390px){.hero-actions .button{gap:10px}.hero-meta{grid-template-columns:1fr}.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:210px}}

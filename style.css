@@ -169,3 +169,8 @@ a,button{ -webkit-tap-highlight-color:transparent }
 
 /* System-wise portfolio listing details */
 .brand-project-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.brand-project-card h3{font-size:22px}.brand-subgroup{padding:15px 0;border-top:1px solid rgba(193,216,239,.13)}.brand-subgroup h4{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px;color:#70deed;font:700 14px Manrope,Arial,sans-serif;letter-spacing:.5px}.brand-subgroup ul{margin:5px 0 0}.listing-tag{font:700 9px 'DM Sans',Arial,sans-serif;letter-spacing:1px;border:1px solid rgba(112,222,237,.35);border-radius:999px;padding:4px 8px;color:#b8eaf0;white-space:nowrap}.brand-project-card:nth-child(3){grid-column:1/-1}@media(max-width:650px){.brand-project-grid{grid-template-columns:1fr}.brand-project-card:nth-child(3){grid-column:auto}.brand-subgroup h4{align-items:flex-start}}
+
+/* Keep portrait at its native proportions and avoid forced stretching */
+.profile-photo-card img{display:block;width:100%;height:auto!important;aspect-ratio:519/638!important;object-fit:contain!important;object-position:center!important;max-height:640px}
+@media(max-width:650px){.profile-photo-card{width:min(100%,340px);margin-inline:auto}.profile-photo-card img{max-height:520px}}
+.photo{width:116px;height:auto;aspect-ratio:519/638;object-fit:contain;object-position:center}

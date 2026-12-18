@@ -360,3 +360,18 @@ body{font-size:15px}
 .z-engineering-logo{width:84px!important;height:68px!important;padding:3px!important;object-fit:contain!important;background:#fff!important;border:1px solid #c9dce6!important;border-radius:10px!important;box-shadow:0 5px 18px rgba(25,55,78,.10)!important}
 .corporate-footer .z-engineering-logo{width:92px!important;height:74px!important}
 @media(max-width:560px){.z-engineering-logo{width:66px!important;height:56px!important}.corporate-footer .z-engineering-logo{width:72px!important;height:60px!important}}
+
+
+/* Home page finalization: clear CTAs and evidence-led project snapshot */
+.corp-actions{align-items:center;flex-wrap:wrap}
+.corp-button.text-button{background:transparent;border:1px solid #b7c9d5;color:#17415a}
+.corp-button.text-button:hover{border-color:#087f98;background:#f0f8fa}
+.corp-proof span{min-width:112px}
+.snapshot-section{padding-top:34px;padding-bottom:42px;border-top:1px solid #d8e3eb;border-bottom:1px solid #d8e3eb}
+.snapshot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.snapshot-card{display:flex;align-items:center;gap:16px;padding:19px 22px;background:linear-gradient(145deg,#fff,#f3f8fb);border:1px solid #d2e0e9;border-radius:10px;box-shadow:0 7px 22px rgba(25,55,78,.045)}
+.snapshot-card strong{font:700 34px/1 'Space Grotesk',sans-serif;color:#087f98;letter-spacing:-1.5px}
+.snapshot-card span{font-size:12px;line-height:1.5;font-weight:650;color:#29465d}
+.snapshot-note{margin:12px 0 0;color:#60768a;font-size:10px;line-height:1.6}
+.corporate-site a:focus-visible,.corporate-site button:focus-visible{outline:3px solid #f0a43b;outline-offset:3px}
+@media(max-width:650px){.corp-actions{gap:9px}.corp-button{justify-content:center}.snapshot-section{padding-top:28px;padding-bottom:32px}.snapshot-grid{grid-template-columns:1fr;gap:9px}.snapshot-card{padding:14px 17px}.snapshot-card strong{font-size:29px}.snapshot-note{font-size:9px}}

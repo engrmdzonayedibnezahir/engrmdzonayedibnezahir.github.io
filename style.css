@@ -468,3 +468,12 @@ body{font-size:15px}
 .service-detail-card:hover .service-image img{transform:scale(1.025);}
 .service-detail-card h3{margin-top:17px;}
 @media(max-width:600px){.service-image{aspect-ratio:16/9;}}
+
+
+/* Consistent real profile portrait across all portfolio pages */
+.inner-hero-profile{width:220px;flex:0 0 220px;display:flex;flex-direction:column;align-items:center;gap:13px;text-align:center}
+.inner-hero-profile img{display:block;width:174px;height:174px;object-fit:cover;object-position:center 24%;border-radius:50%;border:5px solid #fff;outline:2px solid #16869a;box-shadow:0 12px 32px rgba(25,75,98,.16);background:#eaf1f7}
+.inner-hero-profile-caption{display:flex;flex-direction:column;gap:5px;max-width:220px}
+.inner-hero-profile-caption strong{font:800 11px var(--display);letter-spacing:.35px;color:#1b354c}
+.inner-hero-profile-caption small{font-size:8px;line-height:1.5;letter-spacing:.7px;color:#587187}
+@media(max-width:560px){.inner-hero-profile{width:120px;flex-basis:120px;gap:8px}.inner-hero-profile img{width:104px;height:104px;border-width:3px}.inner-hero-profile-caption strong{font-size:9px}.inner-hero-profile-caption small{font-size:7px;letter-spacing:.2px}}

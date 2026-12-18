@@ -496,3 +496,21 @@ body{font-size:15px}
 @media(max-width:1100px){.corporate-brand .brand-name{font-size:12px!important}.corporate-brand .brand-name small{font-size:9px!important}.corporate-nav{font-size:11px!important}}
 @media(max-width:860px){.corporate-header{min-height:94px!important;padding-block:12px!important;gap:12px!important}.corporate-brand{gap:9px!important}.corporate-brand .brand-name{font-size:11px!important;letter-spacing:.35px!important}.corporate-brand .brand-name small{font-size:8px!important;letter-spacing:.45px!important}.corporate-header .green-light-logo{width:58px!important;height:48px!important}.corporate-header .z-engineering-logo{width:60px!important;height:52px!important}.inner-hero-profile{width:220px!important;flex-basis:220px!important}.inner-hero-profile img{width:154px!important;height:154px!important}.inner-hero-profile-caption strong{font-size:14px!important}.inner-hero-profile-caption small{font-size:9px!important}}
 @media(max-width:560px){.corporate-header{min-height:86px!important;padding:10px 14px!important}.corporate-brand{gap:7px!important;max-width:calc(100% - 48px)}.corporate-header .green-light-logo{width:43px!important;height:38px!important;padding:3px!important}.corporate-header .z-engineering-logo{width:45px!important;height:42px!important;padding:3px!important}.corporate-brand .brand-name{font-size:10px!important;line-height:1.25!important;letter-spacing:.1px!important}.corporate-brand .brand-name small{font-size:7px!important;line-height:1.45!important;letter-spacing:.15px!important;margin-top:3px!important}.corporate-brand .brand-name .brand-membership{font-size:6.5px!important;letter-spacing:0!important}.inner-hero-profile{width:100%!important;flex-basis:100%!important;gap:9px!important}.inner-hero-profile img{width:132px!important;height:132px!important;border-width:4px!important}.inner-hero-profile-caption{max-width:100%!important}.inner-hero-profile-caption strong{font-size:13px!important;line-height:1.35!important}.inner-hero-profile-caption small{font-size:8.5px!important;letter-spacing:.1px!important}}
+
+
+/* Mobile inner-page hero: stack text and portrait without horizontal clipping */
+@media(max-width:560px){
+  .inner-page-hero{width:100%;max-width:100%;box-sizing:border-box;overflow:hidden;padding:42px 20px 22px!important}
+  .inner-hero-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;justify-items:stretch;align-items:start;gap:26px!important;width:100%;max-width:100%;box-sizing:border-box;padding:18px 0 28px!important}
+  .inner-hero-grid>div:first-child{width:100%;min-width:0;max-width:100%;}
+  .inner-page-hero .corp-overline{overflow-wrap:anywhere;word-break:normal;letter-spacing:1.5px;margin:18px 0 10px!important}
+  .inner-page-hero h1{font-size:clamp(32px,8.5vw,39px)!important;line-height:1.13!important;letter-spacing:-1.3px!important;overflow-wrap:break-word}
+  .inner-page-hero .corp-lead{font-size:15px;line-height:1.75;max-width:100%;margin-top:17px}
+  .inner-hero-profile{width:100%!important;max-width:100%!important;flex:none!important;display:flex!important;align-items:center!important;justify-content:center!important;margin:0 auto!important;gap:12px!important;text-align:center}
+  .inner-hero-profile img{width:156px!important;height:156px!important;max-width:156px!important;flex:none!important;object-fit:cover;object-position:center 24%}
+  .inner-hero-profile-caption{width:100%;max-width:100%!important;align-items:center!important;text-align:center!important}
+  .inner-hero-profile-caption strong{font-size:14px!important;line-height:1.4!important;letter-spacing:.1px!important;white-space:normal!important}
+  .inner-hero-profile-caption small{font-size:10px!important;line-height:1.5!important;letter-spacing:.15px!important}
+  .inner-page-hero .breadcrumb{width:100%;box-sizing:border-box;flex-wrap:wrap}
+}
+@media(max-width:380px){.inner-hero-profile img{width:138px!important;height:138px!important}.inner-page-hero h1{font-size:32px!important}}

@@ -286,3 +286,23 @@ body{background:#f3f7fb;color:#172b40}
 .corporate-footer .green-light-logo{width:88px;height:68px;padding:7px}
 .z-engineering-logo{display:block;width:54px;height:58px;object-fit:contain;flex:0 0 auto;background:#fff;border:1px solid #cbdde8;border-radius:10px;padding:4px;box-shadow:0 5px 16px rgba(28,54,78,.09)}
 @media(max-width:560px){.green-light-logo{width:62px;height:52px;padding:5px}.corporate-footer .green-light-logo{width:72px;height:58px;padding:6px}.z-engineering-logo{width:48px;height:52px}.corporate-footer .footer-main{display:block}.corporate-footer .brand{max-width:100%;gap:8px}.corporate-footer .brand-name{font-size:8px}.corporate-footer .brand-name small{font-size:6px;letter-spacing:.5px}.corporate-footer .brand-name .footer-membership{font-size:7px}}
+
+/* Engineering identity layer: clean white surfaces with subtle technical detailing */
+body{background:#fff;color:#183047}
+.corp-hero{background-color:#fff;background-image:radial-gradient(circle at 84% 18%,rgba(19,151,174,.07),transparent 24%),linear-gradient(90deg,rgba(17,116,146,.035) 1px,transparent 1px),linear-gradient(rgba(17,116,146,.035) 1px,transparent 1px),linear-gradient(120deg,#fff 0%,#fbfdff 72%,#f5fafc 100%);background-size:auto,32px 32px,32px 32px,auto}
+.corp-hero:after{opacity:.42;background-image:radial-gradient(circle,rgba(8,127,155,.32) 1.5px,transparent 2px),linear-gradient(90deg,rgba(8,127,155,.12) 1px,transparent 1px),linear-gradient(rgba(8,127,155,.12) 1px,transparent 1px);background-size:24px 24px,48px 48px,48px 48px;mask-image:linear-gradient(90deg,transparent 20%,black 100%)}
+.corp-hero-copy:after{content:"";position:absolute;right:-8px;top:12px;width:108px;height:108px;pointer-events:none;opacity:.25;background:linear-gradient(90deg,transparent 48%,#1598ad 49%,#1598ad 51%,transparent 52%),linear-gradient(transparent 48%,#1598ad 49%,#1598ad 51%,transparent 52%);background-size:22px 22px;border:1px solid #1598ad;border-radius:50%;mask-image:radial-gradient(circle,transparent 43%,black 45%,black 47%,transparent 49%)}
+.corp-section{background-color:#fff;background-image:radial-gradient(circle at 96% 8%,rgba(20,143,164,.045),transparent 20%)}
+.intro-band{position:relative}
+.intro-band:after{content:"";position:absolute;right:0;bottom:22px;width:190px;height:44px;opacity:.18;pointer-events:none;background:linear-gradient(90deg,transparent 0 12%,#087f9b 12% 13%,transparent 13% 35%,#087f9b 35% 36%,transparent 36%),linear-gradient(0deg,transparent 0 48%,#087f9b 48% 51%,transparent 51%),radial-gradient(circle at 12% 50%,#087f9b 0 3px,transparent 4px),radial-gradient(circle at 36% 50%,#087f9b 0 3px,transparent 4px),radial-gradient(circle at 88% 50%,#087f9b 0 3px,transparent 4px)}
+.portal-card,.stage-card{position:relative;overflow:hidden}
+.portal-card:after,.stage-card:after{content:"";position:absolute;right:-15px;bottom:-22px;width:105px;height:90px;opacity:.11;pointer-events:none;background:linear-gradient(90deg,transparent 49%,#087f9b 49% 51%,transparent 51%),linear-gradient(transparent 49%,#087f9b 49% 51%,transparent 51%);background-size:18px 18px}
+.portal-card:hover:after,.stage-card:hover:after{opacity:.2}
+.corp-cta{background-color:#fff;background-image:radial-gradient(circle at 10% 20%,rgba(17,145,168,.08),transparent 28%),linear-gradient(90deg,rgba(17,116,146,.045) 1px,transparent 1px),linear-gradient(rgba(17,116,146,.045) 1px,transparent 1px),linear-gradient(130deg,#fff,#f5fafc);background-size:auto,28px 28px,28px 28px,auto}
+.inner-page-hero{background-color:#fff;background-image:radial-gradient(circle at 88% 14%,rgba(25,149,171,.09),transparent 23%),linear-gradient(90deg,rgba(17,116,146,.035) 1px,transparent 1px),linear-gradient(rgba(17,116,146,.035) 1px,transparent 1px);background-size:auto,36px 36px,36px 36px}
+.inner-hero-mark{position:relative;background:radial-gradient(circle,#e8f7fa 0%,#fff 70%);box-shadow:inset 0 0 0 8px rgba(255,255,255,.7)}
+.inner-hero-mark:after{content:"";position:absolute;inset:12px;border:1px dashed rgba(8,127,155,.28);border-radius:50%}
+.corporate-footer{background:#f5f9fc}
+.hero-photo-frame{background:#fff}
+@media(max-width:860px){.corp-hero-copy:after{right:4px;top:0;width:70px;height:70px}.intro-band:after{display:none}}
+@media(prefers-reduced-motion:reduce){.portal-card,.stage-card,.corp-button{transition:none}}

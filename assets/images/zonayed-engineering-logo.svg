@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><style>
+.n{fill:#17324D}.g{fill:#16834A}.r{fill:#D9363E}
+.ln{fill:none;stroke:#17324D;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.name{font-family:Arial,Helvetica,sans-serif;font-size:52px;font-weight:800;letter-spacing:1.4px;fill:#17324D}
+.role{font-family:Arial,Helvetica,sans-serif;font-size:27px;font-weight:700;letter-spacing:4px;fill:#16834A}
+.tag{font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:700;letter-spacing:2.2px;fill:#17324D}
+</style></defs>
+<path d="M600 48 L825 132 L810 360 Q790 505 600 600 Q410 505 390 360 L375 132 Z" fill="none" stroke="#17324D" stroke-width="22" stroke-linejoin="round"/>
+<path d="M600 60 L807 137 L794 345 Q778 470 600 565" fill="none" stroke="#16834A" stroke-width="15" stroke-linejoin="round"/>
+<g class="ln"><path d="M425 215 H500 V260 H545"/><path d="M415 320 H485 V355 H530"/><path d="M775 215 H700 V260 H655"/><path d="M785 320 H715 V355 H670"/><path d="M520 465 V420 H555"/><path d="M680 465 V420 H645"/></g>
+<g fill="#fff" stroke="#16834A" stroke-width="10"><circle cx="425" cy="215" r="13"/><circle cx="415" cy="320" r="13"/><circle cx="775" cy="215" r="13"/><circle cx="785" cy="320" r="13"/><circle cx="520" cy="465" r="13"/><circle cx="680" cy="465" r="13"/></g>
+<path d="M485 205 H715 L505 405 H715" fill="none" stroke="#17324D" stroke-width="58" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M628 205 L550 326 H610 L572 405 L688 278 H625 L675 205 Z" class="g"/>
+<path d="M720 402 C685 365 696 333 721 303 C720 335 746 340 747 367 C764 345 763 320 755 300 C802 348 800 390 765 417 C748 431 728 426 720 402 Z" class="r"/>
+<text x="600" y="675" text-anchor="middle" class="name">ENGR. MD. ZONAYED IBNE ZAHIR</text>
+<path d="M170 720 H350 M850 720 H1030" fill="none" stroke="#16834A" stroke-width="5"/>
+<text x="600" y="730" text-anchor="middle" class="role">ELECTRICAL ENGINEER</text>
+<text x="600" y="778" text-anchor="middle" class="tag">FIRE &amp; LIFE SAFETY | PROJECT MANAGEMENT</text>
+</svg>

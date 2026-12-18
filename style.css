@@ -355,3 +355,8 @@ body{font-size:15px}
 .corporate-footer .green-light-logo{width:92px!important;height:74px!important}
 .z-engineering-logo{width:58px!important;height:62px!important;background:#fff!important;border:1px solid #c9dce6!important;border-radius:11px!important;padding:4px!important;box-shadow:0 5px 18px rgba(25,55,78,.1)!important}
 @media(max-width:560px){.green-light-logo{width:64px!important;height:54px!important}.corporate-footer .green-light-logo{width:72px!important;height:60px!important}.z-engineering-logo{width:48px!important;height:52px!important}.corp-hero{background-size:28px 28px,28px 28px,auto,auto!important}}
+
+/* Approved Z Engineering brand mark sizing */
+.z-engineering-logo{width:84px!important;height:68px!important;padding:3px!important;object-fit:contain!important;background:#fff!important;border:1px solid #c9dce6!important;border-radius:10px!important;box-shadow:0 5px 18px rgba(25,55,78,.10)!important}
+.corporate-footer .z-engineering-logo{width:92px!important;height:74px!important}
+@media(max-width:560px){.z-engineering-logo{width:66px!important;height:56px!important}.corporate-footer .z-engineering-logo{width:72px!important;height:60px!important}}

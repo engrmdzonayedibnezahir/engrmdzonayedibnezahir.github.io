@@ -477,3 +477,22 @@ body{font-size:15px}
 .inner-hero-profile-caption strong{font:800 11px var(--display);letter-spacing:.35px;color:#1b354c}
 .inner-hero-profile-caption small{font-size:8px;line-height:1.5;letter-spacing:.7px;color:#587187}
 @media(max-width:560px){.inner-hero-profile{width:120px;flex-basis:120px;gap:8px}.inner-hero-profile img{width:104px;height:104px;border-width:3px}.inner-hero-profile-caption strong{font-size:9px}.inner-hero-profile-caption small{font-size:7px;letter-spacing:.2px}}
+
+
+/* December 2026 typography and header scale refinement */
+.corporate-header{min-height:104px!important;padding-block:17px!important;gap:28px!important}
+.corporate-brand{gap:14px!important}
+.corporate-brand .brand-name{font-size:14px!important;line-height:1.25!important;letter-spacing:.75px!important}
+.corporate-brand .brand-name small{font-size:10px!important;line-height:1.55!important;letter-spacing:1.05px!important;margin-top:4px!important}
+.corporate-brand .brand-name .brand-membership{font-size:9px!important;letter-spacing:.65px!important}
+.corporate-header .green-light-logo{width:78px!important;height:62px!important}
+.corporate-header .z-engineering-logo{width:84px!important;height:68px!important}
+.corporate-nav{font-size:12px!important;gap:clamp(11px,1.5vw,23px)!important}
+.inner-hero-profile{width:260px!important;flex-basis:260px!important;gap:15px!important}
+.inner-hero-profile img{width:184px!important;height:184px!important}
+.inner-hero-profile-caption{max-width:260px!important}
+.inner-hero-profile-caption strong{font-size:16px!important;line-height:1.35!important;letter-spacing:.15px!important}
+.inner-hero-profile-caption small{font-size:10px!important;line-height:1.6!important;letter-spacing:.35px!important}
+@media(max-width:1100px){.corporate-brand .brand-name{font-size:12px!important}.corporate-brand .brand-name small{font-size:9px!important}.corporate-nav{font-size:11px!important}}
+@media(max-width:860px){.corporate-header{min-height:94px!important;padding-block:12px!important;gap:12px!important}.corporate-brand{gap:9px!important}.corporate-brand .brand-name{font-size:11px!important;letter-spacing:.35px!important}.corporate-brand .brand-name small{font-size:8px!important;letter-spacing:.45px!important}.corporate-header .green-light-logo{width:58px!important;height:48px!important}.corporate-header .z-engineering-logo{width:60px!important;height:52px!important}.inner-hero-profile{width:220px!important;flex-basis:220px!important}.inner-hero-profile img{width:154px!important;height:154px!important}.inner-hero-profile-caption strong{font-size:14px!important}.inner-hero-profile-caption small{font-size:9px!important}}
+@media(max-width:560px){.corporate-header{min-height:86px!important;padding:10px 14px!important}.corporate-brand{gap:7px!important;max-width:calc(100% - 48px)}.corporate-header .green-light-logo{width:43px!important;height:38px!important;padding:3px!important}.corporate-header .z-engineering-logo{width:45px!important;height:42px!important;padding:3px!important}.corporate-brand .brand-name{font-size:10px!important;line-height:1.25!important;letter-spacing:.1px!important}.corporate-brand .brand-name small{font-size:7px!important;line-height:1.45!important;letter-spacing:.15px!important;margin-top:3px!important}.corporate-brand .brand-name .brand-membership{font-size:6.5px!important;letter-spacing:0!important}.inner-hero-profile{width:100%!important;flex-basis:100%!important;gap:9px!important}.inner-hero-profile img{width:132px!important;height:132px!important;border-width:4px!important}.inner-hero-profile-caption{max-width:100%!important}.inner-hero-profile-caption strong{font-size:13px!important;line-height:1.35!important}.inner-hero-profile-caption small{font-size:8.5px!important;letter-spacing:.1px!important}}

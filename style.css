@@ -375,3 +375,45 @@ body{font-size:15px}
 .snapshot-note{margin:12px 0 0;color:#60768a;font-size:10px;line-height:1.6}
 .corporate-site a:focus-visible,.corporate-site button:focus-visible{outline:3px solid #f0a43b;outline-offset:3px}
 @media(max-width:650px){.corp-actions{gap:9px}.corp-button{justify-content:center}.snapshot-section{padding-top:28px;padding-bottom:32px}.snapshot-grid{grid-template-columns:1fr;gap:9px}.snapshot-card{padding:14px 17px}.snapshot-card strong{font-size:29px}.snapshot-note{font-size:9px}}
+
+
+/* About page: editorial profile, career timeline, education and credentials */
+.about-profile-grid{display:grid;grid-template-columns:minmax(230px,.78fr) minmax(0,1.45fr);gap:clamp(28px,5vw,68px);align-items:center;max-width:1160px;margin:0 auto}
+.about-photo-wrap{position:relative;max-width:390px;padding:12px;border:1px solid #cbdce6;border-radius:18px;background:linear-gradient(145deg,#f1f7fa,#fff);box-shadow:0 16px 42px rgba(20,54,78,.09)}
+.about-profile-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 24%;border-radius:11px}
+.about-photo-caption{display:flex;flex-direction:column;gap:5px;padding:15px 8px 5px}
+.about-photo-caption strong{font:700 12px 'Space Grotesk',sans-serif;letter-spacing:.04em;color:#17364d}
+.about-photo-caption span{font-size:11px;color:#587084}
+.about-intro-copy h2{font:700 clamp(30px,4vw,48px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-1.5px;color:#142b40;margin:13px 0 20px}
+.about-intro-copy h2 span,.about-career-section h2 span,.about-education-section h2 span,.about-publication-section h2 span,.about-certifications-section h2 span{color:#087f98}
+.about-intro-copy>p:not(.corp-lead){color:#4b6276;font-size:14px;line-height:1.85}
+.about-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:25px}
+.about-facts>div{padding:13px;border:1px solid #d5e2e9;border-radius:9px;background:#f7fafc}
+.about-facts small{display:block;font-size:9px;letter-spacing:.08em;color:#698094;line-height:1.5}
+.about-facts strong{display:block;margin-top:7px;font:600 12px/1.4 'Space Grotesk',sans-serif;color:#19384f}
+.about-career-section,.about-publication-section{background:#f7fafc!important}
+.career-entry{display:grid;grid-template-columns:190px minmax(0,1fr);gap:30px;max-width:1080px;margin:28px auto 0;padding:28px;border:1px solid #d2e0e8;border-radius:14px;background:#fff;box-shadow:0 10px 30px rgba(24,55,77,.045)}
+.career-period{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:22px}
+.career-period span,.education-level,.publication-index{font-size:10px;letter-spacing:.1em;font-weight:750;color:#087f98}
+.career-period b{font:700 48px 'Space Grotesk',sans-serif;color:#d8e8ee}
+.career-detail h3,.education-card h3,.publication-card h3,.certification-card h3{font:700 20px/1.3 'Space Grotesk',sans-serif;color:#17364d;margin:0 0 7px}
+.career-detail h4{font-size:13px;color:#087f98;margin:0 0 15px}
+.career-detail>p,.career-detail li,.education-card p,.publication-card p,.certification-card p{font-size:13px;line-height:1.8;color:#52697d}
+.about-bullet-list{padding-left:19px;margin:13px 0}
+.about-bullet-list li{padding:3px 0}
+.career-highlight{padding:13px 15px;border-left:3px solid #087f98;background:#f0f7f9;border-radius:0 7px 7px 0}
+.education-list{display:grid;gap:12px;max-width:1080px;margin:26px auto 0}
+.education-card{display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;align-items:start;padding:22px 25px;border:1px solid #d4e1e9;border-radius:12px;background:#fff}
+.education-year{font:700 26px 'Space Grotesk',sans-serif;color:#087f98}
+.education-card h3{margin:6px 0}
+.education-card p{margin:0 0 7px}
+.education-card strong{font-size:12px;color:#25475f}
+.publication-card{max-width:900px;margin:25px auto 0;padding:28px 30px;border:1px solid #cddfe8;border-radius:13px;background:#fff;box-shadow:0 10px 28px rgba(24,55,77,.045)}
+.publication-card h3{font-size:23px;margin:12px 0}
+.publication-footer{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:18px;padding-top:15px;border-top:1px solid #e0e9ee;font-size:11px;font-weight:700;color:#087f98}
+.certification-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:1080px;margin:25px auto 0}
+.certification-card{padding:20px 22px;border:1px solid #d4e1e9;border-radius:11px;background:linear-gradient(145deg,#fff,#f4f8fb)}
+.certification-card>span{display:block;margin-bottom:15px;font:700 13px 'Space Grotesk',sans-serif;color:#0a839b}
+.certification-card h3{font-size:16px}
+.certification-card p{margin:0;font-size:11px}
+@media(max-width:760px){.about-profile-grid{grid-template-columns:1fr}.about-photo-wrap{max-width:330px;margin:0 auto}.about-facts{grid-template-columns:1fr}.career-entry{grid-template-columns:1fr;gap:12px;padding:21px}.career-period{flex-direction:row;align-items:center}.career-period b{font-size:32px}.education-card{grid-template-columns:75px minmax(0,1fr);gap:12px;padding:18px}.education-year{font-size:22px}.certification-grid{grid-template-columns:1fr}.publication-card{padding:22px}}
